@@ -40,9 +40,9 @@ Publications
 
 1. **Automatic Parallelization of Python programs for Distributed Heterogeneous Computing**. Jun Shirako, Akihiro Hayashi, Sri Raj Paul, Alexey Tumanov and Vivek Sarkar. 28th International European Conference on Parallel and Distributed Computing (Euro-Par2022), August 2022. [DOI](https://doi.org/10.1007/978-3-031-12597-3_22)
 
-1. **A Productive and Scalable Actor-based Programming System for PGAS Applications**. Sri Raj Paul, Akihiro Hayashi, Kun Chen, and Vivek Sarkar. 22th International Conference on Computational Science (ICCS2022), June 2022. [DOI](https://doi.org/10.1007/978-3-031-08751-6_17)
+1. **A Productive and Scalable Actor-based Programming System for PGAS Applications**. Sri Raj Paul, Akihiro Hayashi, Kun Chen, and Vivek Sarkar. 22nd International Conference on Computational Science (ICCS2022), June 2022. [DOI](https://doi.org/10.1007/978-3-031-08751-6_17)
 
-1. **Towards Chapel-based Exascale Tree Search Algorithms: dealing with multiple GPU accelerators**. Tiago Carneiro, Nouredine Melab, Akihiro Hayashi, Vivek Sarkar. 18th International Conference on High Performance Computing & Simulation (HPCS2020), March 2021. Receipient of Outstanding Paper Award. [[LINK](https://hal.science/hal-03149394v1)]
+1. **Towards Chapel-based Exascale Tree Search Algorithms: dealing with multiple GPU accelerators**. Tiago Carneiro, Nouredine Melab, Akihiro Hayashi, Vivek Sarkar. 18th International Conference on High Performance Computing & Simulation (HPCS2020), March 2021. Recipient of the Outstanding Paper Award. [[LINK](https://hal.science/hal-03149394v1)]
 
 1. **Enabling Resilience in Asynchronous Many-Task Programming Models**. Sri Raj Paul, Akihiro Hayashi, Nicole Slattengren, Hemanth Kolla, Matthew Whitlock, Seonmyeong Bak, Keita Teranishi, Jackson Mayo, Vivek Sarkar. 25th International European Conference on Parallel and Distributed Computing (Euro-Par2019), August 2019. [DOI](https://doi.org/10.1007/978-3-030-29400-7_25)
 
@@ -149,7 +149,7 @@ Publications
 
 1. **OSCAR Parallelizing Compiler Cooperative Heterogeneous Multi-core Architecture**. Akihiro Hayashi, Yasutaka Wada, Hiroaki Shikano, Teruo Kamiayama, Takeshi Watanabe, Takeshi Sekiguchi, Masayoshi Mase, 18th International Conference on Parallel Architectures and Compilation Techniques (PACT2009), September 2009.
 
-## Patents (include applications)
+## Patents (including Applications)
 
 1. **Parallelism extraction method and method for making program**. Hironori Kasahara, Keiji Kimura, Akihiro Hayashi, Hiroki Mikami, Yohei Kanehagi, Dan Umeda, Mitsuo Sawada. [LINK](https://patents.google.com/patent/US20150363230A1/en)
 
@@ -163,7 +163,7 @@ Publications
 
 1. **How to design human actions by digital technology?** The National Convention of IPSJ, March 2013. (in Japanese)
 
-## Refereed Presentations/Papers without Preceedings
+## Refereed Presentations/Papers without Proceedings
 
 1. **Fine-grained-Asynchronous Bulk-Synchronous Processing for Graph Analytics**. Vivek Sarkar and Akihiro Hayashi. 2024 SIAM Conference on Parallel Processing for Scientific Computing (SIAM-PP24), March 2024.
 

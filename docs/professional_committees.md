@@ -16,7 +16,7 @@ Professional Committees
 - International European Conference on Parallel and Distributed Computing ([Euro-Par](https://euro-par.org/))
     - PC (2023)
 - International Conference on Computer Science and Software Engineering ([CASCON](https://cascon.ca/))
-    - PC (2018-2026)
+    - PC (2018,2019,2021-2026)
 - IEEE International Conference on Parallel and Distributed Systems (ICPADS)
     - PC (2016)
 - IPSJ Symposium on Advanced Computing Systems and Infrastructures (SACSIS)
@@ -41,10 +41,11 @@ Professional Committees
 
 ## Journal Reviewers
 - ACM
-    - [Transactions on Quantum Computing (TQC)](https://dl.acm.org/journal/tqc) (2026)
+    - [Transactions on Parallel Computing (TOPC)](https://dl.acm.org/journal/topc) (2026)
+    - [Transactions on Quantum Computing (TQC)](https://dl.acm.org/journal/tqc) (2025,2026)
     - [Computing Surveys (CSUR)](https://dl.acm.org/journal/csur) (2025, 2026)
+    - [Transactions on Architecture and Code Optimization (TACO)](https://dl.acm.org/journal/taco) (2021, 2022, 2025, 2026)
     - [Transactions on Mathematical Software (TOMS)](https://dl.acm.org/journal/toms) (2025)
-    - [Transactions on Architecture and Code Optimization (TACO)](https://dl.acm.org/journal/taco) (2021, 2022, 2025)
     - [Transactions on Programming Languages and Systems (TOPLAS)](https://dl.acm.org/journal/toplas) (2018)
     - [Transactions on Embedded Computing Systems (TECS)](https://dl.acm.org/journal/tecs)(2015)
 - IEEE

@@ -61,8 +61,8 @@ Conducted research on automatic parallelization and power reduction for embedded
 
 ### Courses
 - Computer Literacy, Waseda University, Spring 2012. (English Course)
-- C Programming, Waseda Univerisity, Fall 2012. (English Course)
-- Science and Engineering Lab., Waseda Univerisity, Spring/Fall 2012. (Japanese Course)
+- C Programming, Waseda University, Fall 2012. (English Course)
+- Science and Engineering Lab, Waseda University, Spring/Fall 2012. (Japanese Course)
 
 ### Tutorials
 - Fundamentals of CUDA Programming, Waseda University, Spring/Fall 2018

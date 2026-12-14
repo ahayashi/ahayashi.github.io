@@ -103,7 +103,7 @@ Conducted research on automatic parallelization and power reduction for embedded
 - Total Award Amount: $358,000
 - As co-PI, Dr. Hayashi led a technical research thrust, directing research activities, coordinating technical execution, and ensuring the delivery of research outcomes and technical deliverables to the project sponsor.
 
-#### Core Competencies
+## Core Competencies
 - Languages: C/C++, Java, Python
 - Parallel & Heterogeneous Programming: OpenMP, MPI, OpenSHMEM, Chapel, Kokkos, CUDA, HIP, SYCL
 - Compiler & Runtime Systems: Clang/LLVM, HClib-Actor

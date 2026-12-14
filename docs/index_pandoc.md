@@ -43,11 +43,4 @@ Dr. Hayashi has played key technical and leadership roles in externally funded r
 Dr. Hayashi is active in the research community, serving on program committees for top conferences such as PPoPP and reviewing for leading journals. To date, he has reviewed over 20 journal and 120 conference/workshop papers. Additionally, since 2023, he has been an associate and guest editor for [the IEICE Transactions on Information and Systems](https://search.ieice.org/bin/index.php?category=D&lang=E
 ), and has been a member of [the OpenSHMEM API specification](http://openshmem.org/site/) committee since 2021. 
 
-#### Core Competencies
-- Languages: C/C++, Java, Python
-- Parallel & Heterogeneous Programming: OpenMP, MPI, OpenSHMEM, Chapel, Kokkos, CUDA, HIP, SYCL
-- Compiler & Runtime Systems: Clang/LLVM, HClib-Actor
-- Performance Engineering & Tooling: Nsight, VTune, CrayPat 
-- Domain-Specific Frameworks: PyTorch (ML/AI), Qulacs (Quantum)
-
 \newpage

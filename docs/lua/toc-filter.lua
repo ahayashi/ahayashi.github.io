@@ -11,10 +11,11 @@ function Header(el)
     ["Workshop Publications"] = true,
   }
 
-  if el.level >= 3 then
+  if el.level >= 2 then
     for prefix, _ in pairs(nokeep) do
       if title:sub(1, #prefix) == prefix then
         el.classes:insert("unlisted")
+        el.classes:insert("unnumbered")
         break
       end
     end

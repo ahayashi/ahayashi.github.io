@@ -12,17 +12,11 @@ function Header(el)
   }
 
   if el.level >= 3 then
-    local selected = true
-
     for prefix, _ in pairs(nokeep) do
       if title:sub(1, #prefix) == prefix then
-        selected = false
+        el.classes:insert("unlisted")
         break
       end
-    end
-
-    if not selected then
-      el.attributes["unlisted"] = "true"
     end
   end
 

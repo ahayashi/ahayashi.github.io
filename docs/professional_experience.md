@@ -100,11 +100,11 @@ Conducted research on automatic parallelization and power reduction for embedded
 
 ### [ORNL STAQC](https://www.ornl.gov/news/ornl-study-plans-quantum-hpc-software-stack/): "Software Stack and Algorithm for Automating Quantum-Classical Computing" 
 - PI: Jeffrey Young, co-PIs: Akihiro Hayashi, Tom Conte, Vivek Sarkar
-- Total Award Amount: $358,000
+- Total Award Amount: $358,658
 - As co-PI, Dr. Hayashi led a technical research thrust, directing research activities, coordinating technical execution, and ensuring the delivery of research outcomes and technical deliverables to the project sponsor.
 
 ### Additional Sponsored Research
-- Dr. Hayashi has contributed to additional externally funded research projects sponsored by BAH, SNL, IBM, and ORNL, bringing the combined award value of projects in which he has contributed to proposal development, research, or technical leadership to approximately $18.8M.
+- Dr. Hayashi has contributed to additional BAH, SNL, IBM, and ORNL projects through proposal development and technical leadership, with a combined project award value of approximately $18.8M.
 
 ## Core Competencies
 - Languages: C/C++, Java, Python

@@ -95,7 +95,7 @@ Conducted research on automatic parallelization and power reduction for embedded
 - Leadership Contributions: Dr. Hayashi led software research and technical execution within this large-scale, multi-institutional collaboration, coordinating research activities, mentoring team members, overseeing technical progress and deliverables, and communicating research outcomes to project stakeholders.
 
 ### [NSF POSE](https://www.nsf.gov/funding/opportunities/pose-pathways-enable-open-source-ecosystems/505982/nsf24-606): "Developing Ecosystem and Community for OpenGPU Hardware and Software"
-- Role: Team Lead
+- Role: Team Lead for [the NSF I-Corps for POSE/PESOSE](https://www.nsf.gov/funding/opportunities/pesose-pathways-enable-secure-open-source-ecosystems/updates/120507)
 - Leadership Contributions: Dr. Hayashi led stakeholder engagement and ecosystem-development activities, coordinating and synthesizing insights from over 100 stakeholder interviews. He managed progress reporting, developed and delivered the final Phase I presentation, and translated stakeholder findings into a strategic roadmap for developing a sustainable open-source hardware and software ecosystem.
 
 ### [ORNL STAQC](https://www.ornl.gov/news/ornl-study-plans-quantum-hpc-software-stack/): "Software Stack and Algorithm for Automating Quantum-Classical Computing" 

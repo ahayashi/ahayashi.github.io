@@ -92,7 +92,7 @@ Conducted research on automatic parallelization and power reduction for embedded
 ### [IARPA AGILE](https://www.iarpa.gov/research-programs/agile-2): "Flow-Optimized Reconfigurable Zones of Acceleration (FORZA)"
 - PI: Vivek Sarkar, co-PIs: Tom Conte, Alex Daglis, Akihiro Hayashi, Hyesoon Kim, Rich Vuduc (Georgia Tech), Scott Beamer (UC Santa Cruz), Peter Kogge (U. Notre Dame), Dean Chester, Gunnar Gunnarsson, Todd Inglett, Brian Smith (Cornelis Networks), Marty Deneroff, Tim Dysart (Lucata), Dave Donofrio, John Leidel (Tactical Computing Labs).
 - Total Award Amount: $15,847,862 (shared among six institutions).
-- Dr. Hayashi led software research and technical execution within this large-scale, multi-institutional collaboration, coordinating research activities, mentoring team members, overseeing technical progress and deliverables, and communicating research outcomes to project stakeholders.
+- Leadership Contributions: Dr. Hayashi led software research and technical execution within this large-scale, multi-institutional collaboration, coordinating research activities, mentoring team members, overseeing technical progress and deliverables, and communicating research outcomes to project stakeholders.
 
 ### [NSF POSE](https://www.nsf.gov/funding/opportunities/pose-pathways-enable-open-source-ecosystems/505982/nsf24-606): "Developing Ecosystem and Community for OpenGPU Hardware and Software"
 - Role: Team Lead

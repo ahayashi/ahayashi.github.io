@@ -4,9 +4,10 @@ Professional Experience
 ## Professional
 
 ### 2025-present: Principal Research Scientist, Georgia Institute of Technology, Atlanta, GA, USA
-- Leading the technical vision, proposal development, and execution of single- and multi-institution research projects
-- Leading externally funded research projects as co-principal investigator, key personnel, and team lead
-- Serving on conference organizing/program committees, journal editorial boards, and specification committees in high-performance computing and programming models
+- Lead the technical vision, proposal development, and execution of single- and multi-institution research programs in high-performance computing, programming systems, and open-source GPU infrastructure.
+- Serve as Team Lead for NSF POSE Phase I ecosystem-discovery effort for [OpenGPU](https://vortexgpgpu.github.io/index.html), coordinating and synthesizing 100+ stakeholder interviews and developing and delivering the final Phase I presentation.
+- Lead externally funded research activities as Co-PI, key personnel, technical lead, and team lead, with responsibilities spanning research strategy, team coordination, mentoring, and sponsor communication.
+- Serve the computing profession through conference leadership, program committees, journal editorial roles, peer review, and the OpenSHMEM API specification committee.
 
 ### 2019-2025: Senior Research Scientist, Georgia Institute of Technology, Atlanta, GA, USA
 
@@ -86,9 +87,27 @@ Conducted research on automatic parallelization and power reduction for embedded
 - IPSJ SIG recommended Ph.D thesis, September 2012.
 - Best presentation award, 5th GCOE Symposium, September 2009.
 
-## Selected Grants
-- IARPA AGILE: Flow-Optimized Reconfigurable Zones of Acceleration (FORZA)”. PI: Vivek Sarkar, co-PIs: Tom Conte, Alex Daglis, Akihiro Hayashi, Hyesoon Kim, Rich Vuduc (Georgia Tech), Scott Beamer (UC Santa Cruz), Peter Kogge (U. Notre Dame), Dean Chester, Gunnar Gunnarsson, Todd Inglett, Brian Smith (Cornelis Networks), Marty Deneroff, Tim Dysart (Lucata), Dave Donofrio, John Leidel (Tactical Computing Labs). Total Award Amount: $15,847,862 (shared among six institutions).
-- ORNL STAQC: “Software Stack and Algorithm for Automating Quantum-Classical Computing”. PI: Jeffrey Young, co-PIs: Akihiro Hayashi, Tom Conte, Vivek Sarkar Total Award Amount: $358,000
+## Selected Sponsored Programs and Leadership Roles
 
+### [IARPA AGILE](https://www.iarpa.gov/research-programs/agile-2): "Flow-Optimized Reconfigurable Zones of Acceleration (FORZA)"
+- PI: Vivek Sarkar, co-PIs: Tom Conte, Alex Daglis, Akihiro Hayashi, Hyesoon Kim, Rich Vuduc (Georgia Tech), Scott Beamer (UC Santa Cruz), Peter Kogge (U. Notre Dame), Dean Chester, Gunnar Gunnarsson, Todd Inglett, Brian Smith (Cornelis Networks), Marty Deneroff, Tim Dysart (Lucata), Dave Donofrio, John Leidel (Tactical Computing Labs).
+- Total Award Amount: $15,847,862 (shared among six institutions).
+- Dr. Hayashi led software research and technical execution within this large-scale, multi-institutional collaboration, coordinating research activities, mentoring team members, overseeing technical progress and deliverables, and communicating research outcomes to project stakeholders.
+
+### [NSF POSE](https://www.nsf.gov/funding/opportunities/pose-pathways-enable-open-source-ecosystems/505982/nsf24-606): "Developing Ecosystem and Community for OpenGPU Hardware and Software"
+- Role: Team Lead
+- Leadership Contributions: Dr. Hayashi led stakeholder engagement and ecosystem-development activities, coordinating and synthesizing insights from over 100 stakeholder interviews. He managed progress reporting, developed and delivered the final Phase I presentation, and translated stakeholder findings into a strategic roadmap for developing a sustainable open-source hardware and software ecosystem.
+
+### [ORNL STAQC](https://www.ornl.gov/news/ornl-study-plans-quantum-hpc-software-stack/): "Software Stack and Algorithm for Automating Quantum-Classical Computing" 
+- PI: Jeffrey Young, co-PIs: Akihiro Hayashi, Tom Conte, Vivek Sarkar
+- Total Award Amount: $358,000
+- As co-PI, Dr. Hayashi led a technical research thrust, directing research activities, coordinating technical execution, and ensuring the delivery of research outcomes and technical deliverables to the project sponsor.
+
+#### Core Competencies
+- Languages: C/C++, Java, Python
+- Parallel & Heterogeneous Programming: OpenMP, MPI, OpenSHMEM, Chapel, Kokkos, CUDA, HIP, SYCL
+- Compiler & Runtime Systems: Clang/LLVM, HClib-Actor
+- Performance Engineering & Tooling: Nsight, VTune, CrayPat 
+- Domain-Specific Frameworks: PyTorch (ML/AI), Qulacs (Quantum)
 
 

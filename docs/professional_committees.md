@@ -58,7 +58,7 @@ Professional Committees
 - [PLOS ONE](https://journals.plos.org/plosone/) (2023, 2024)
 - Journal of Cybersecurity and Privacy (JCP)(2023)
 - Arabian Journal for Science and Engineering (2017)
-- Journal of Parallel and Distributed Computing (JDPC) (2017)
+- Journal of Parallel and Distributed Computing (JPDC) (2017)
 - IPSJ (Information Processing Society of Japan) Journals (2014, 2015, 2024)
 - IEICE (The Institute of Electronics, Information and Communication Engineers) Transactions on Information and Systems (2012, 2013, 2020)
 

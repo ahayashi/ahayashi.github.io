@@ -1,7 +1,7 @@
 Publications
 ============
 
-## Ph.D Dissertation
+## Ph.D. Dissertation
 - **Studies on Automatic Parallelization for Heterogeneous and Homogeneous Multicore Processors**. Akihiro Hayashi. Waseda University. February 2012.
 
 ## Refereed Papers
@@ -15,7 +15,7 @@ Publications
 
 1. **Performance Evaluation of OpenMP’s Target Construct on GPUs**. Akihiro Hayashi, Jun Shirako, Ettore Tiotto, Robert Ho, Vivek Sarkar. International Journal of High Performance Computing and Networking (IJHPCN), Vol. 13, No. 1, 2019. [DOI](https://doi.org/10.1504/IJHPCN.2019.097051)
 
-1. **Automatic Parallelization of Designed Engine Control C Codes by MATLAB/Simulink**. Dan Umeda, Yohei Kanehagi, Hiroki Mikami, Akihiro Hayashi, Mitsuhiro Tani, Hiroshi Mori, Keiji Kimura, Kasahara Hironori, IPSJ Journal, August, 2014. [LINK](https://cir.nii.ac.jp/crid/1050845762834688256) (in Japanese)
+1. **Automatic Parallelization of Designed Engine Control C Codes by MATLAB/Simulink**. Dan Umeda, Yohei Kanehagi, Hiroki Mikami, Akihiro Hayashi, Mitsuhiro Tani, Hiroshi Mori, Keiji Kimura, Hironori Kasahara, IPSJ Journal, August, 2014. [LINK](https://cir.nii.ac.jp/crid/1050845762834688256) (in Japanese)
 
 1. **Parallelizing Compiler Framework and API for Heterogeneous Multicores**. Akihiro Hayashi, Yasutaka Wada, Takeshi Watanabe, Takeshi Sekiguchi, Masayoshi Mase, Jun Shirako, Keiji Kimura and Hironori Kasahara, IPSJ Transactions on Advanced Computing Systems (ACS), Vol.5, No.1, pp.68-79, November. 2011. [LINK](https://cir.nii.ac.jp/crid/1050564287855174016) (in Japanese)
 
@@ -95,7 +95,7 @@ Publications
 
 1. **A Multi-Level Platform-Independent GPU API for High-Level Programming Models**. Akihiro Hayashi, Sri Raj Paul and Vivek Sarkar, HPC on Heterogeneous Hardware Workshop (H3), June 2022. (co-located with ISC22) [DOI](https://doi.org/10.1007/978-3-031-23220-6_7)
 
-1. **Integrating Inter-Node Communication with a Resilient Asynchronous Many-Task Runtime System**. Sri Raj Paul, Akihiro Hayashi, Matthew Whitlock, Seonmyeong Back, Keita Teranishi, Jackson Mayo, Max Grossman, Vivek Sarkar, International IEEE workshop on Exascale MPI (ExaMPI), November 2020. (co-located with SC20) [DOI](https://doi.org/10.1109/ExaMPI52011.2020.00010)
+1. **Integrating Inter-Node Communication with a Resilient Asynchronous Many-Task Runtime System**. Sri Raj Paul, Akihiro Hayashi, Matthew Whitlock, Seonmyeong Bak, Keita Teranishi, Jackson Mayo, Max Grossman, Vivek Sarkar, International IEEE workshop on Exascale MPI (ExaMPI), November 2020. (co-located with SC20) [DOI](https://doi.org/10.1109/ExaMPI52011.2020.00010)
 
 1. **Exploring a multi-resolution GPU programming model for Chapel**. Akihiro Hayashi, Sri Raj Paul, Vivek Sarkar, 7th Annual Chapel Implementers and Users Workshop (CHIUW), May 2020. (co-located with IPDPS2020) [DOI](https://doi.org/10.1109/IPDPSW50202.2020.00117)
 
@@ -137,7 +137,7 @@ Publications
 
 1. **Runtime Automatic Parallelization of JVM Applications**. Akihiro Hayashi, Gita Koblents, Max Grossman, Kazuaki Ishizaki, Alon Housfater, Jimmy Kwa, Vivek Sarkar. 28th Annual International Conference on Computer Science and Software Engineering (CASCON), November 2018 (Won the best exhibit out of 72 exhibits)
 
-1. **Runtime Automatic Parallelization of JVM Applications**. Akihiro Hayashi, Gita Koblents, Max Grossman, Kazuaki Ishizaki, Alon Housfater, Jimmy Kwa, Vivek Sarkar. 27th Annual International Conference on Computer Science and Software Engineering (CASCON), November 2017 (Won the best exhibit out of 68 exhibits)
+1. **Runtime Automatic Parallelization of JVM Applications**. Akihiro Hayashi, Gita Koblents, Max Grossman, Kazuaki Ishizaki, Alon Housfater, Jimmy Kwa, Vivek Sarkar. 27th Annual International Conference on Computer Science and Software Engineering (CASCON), November 2017 (Won the best exhibit out of 54 exhibits)
 
 1. **Tackling GPU Programmability and Profitability Using IBM JIT Code Generation and Performance Prediction**. Akihiro Hayashi, Gita Koblents, Max Grossman, Kazuaki Ishizaki, Alon Housfater, Jimmy Kwa, Vivek Sarkar. 26th Annual International Conference on Computer Science and Software Engineering (CASCON), November 2016
 
@@ -177,7 +177,7 @@ Publications
 
 1. **Composing Asynchrony, Communication and Resilience**. Sri Raj Paul, Akihiro Hayashi, Nicole Slattengren, Hemanth Kolla, Seonmyeong Bak, Matthew Whitlock, Jackson Mayo, Keita Teranishi, Vivek Sarkar and Max Grossman. 2020 SIAM Conference on Parallel Processing for Scientific Computing (SIAM-PP20)
 
-1. **Scalable Efficient Fault Tolerance in Asynchronous Many Task (AMT) Programming Models**. Keita Teranishi, Hemanth Kolla, Nicole Slattengren, Mayo Jackson, Sri Raj Paul, Akihiro Hayashi, Vivek Sarkar, Seonmyeong Bak. 2019 SIAM Conference on Parallel Processing for Scientific Computing (SIAM-PP19)
+1. **Scalable Efficient Fault Tolerance in Asynchronous Many Task (AMT) Programming Models**. Keita Teranishi, Hemanth Kolla, Nicole Slattengren, Jackson Mayo, Sri Raj Paul, Akihiro Hayashi, Vivek Sarkar, Seonmyeong Bak. 2019 SIAM Conference on Parallel Processing for Scientific Computing (SIAM-PP19)
 
 1. **Fault Tolerance in AMT Programming Models & Runtimes**. Hemanth Kolla, Keita Teranishi, Nicole Slattengren, Matthew Whitlock, Jackson Mayo, Sri Raj Paul, Akihiro Hayashi, Vivek Sarkar. 2018 ACM Conference on Platform for Advanced Scientific Computing (PASC2018)
 
@@ -193,7 +193,7 @@ Publications
 
 1. **OSCAR API v2.1: Extensions for an Advanced Accelerator Control Scheme to a Low-Power Multicore API**. Keiji Kimura, Cecilia Gonzales-Alvarez, Akihiro Hayashi, Hiroki Mikami, Mamoru Shimaoka, Jun Shirako, Hironori Kasahara, 17th Workshop on Compilers for Parallel Computing (CPC2013), July 2013
 
-1. **OSCAR Parallelizing Compiler and API for Real-time Low Power Heterogeneous Multicores**. Akihiro Hayashi, Mamoru Shimaoka, Hiroki Mikmi, Masayoshi Mase, Yasutaka Wada, Jun Shirako, Keiji Kimura, and Hironori Kasahara, 16th Workshop on Compilers for Parallel Computing (CPC2012), January 2012.
+1. **OSCAR Parallelizing Compiler and API for Real-time Low Power Heterogeneous Multicores**. Akihiro Hayashi, Mamoru Shimaoka, Hiroki Mikami, Masayoshi Mase, Yasutaka Wada, Jun Shirako, Keiji Kimura, and Hironori Kasahara, 16th Workshop on Compilers for Parallel Computing (CPC2012), January 2012.
 
 1. **Performance of OSCAR Multigrain Parallelizing Compiler on Multicore Processors**. Hiroki Mikami, Jun Shirako, Masayoshi Mase, Takamichi Miyamoto, Hirofumi Nakano, Fumiyo Takano, Akihiro Hayashi, Yasutaka Wada, Keiji Kimura, Hironori Kasahara, 14th Workshop on Compilers for Parallel Computing(CPC2009), January 2009.
 
@@ -201,7 +201,7 @@ Publications
 
 1. **Resilient Asynchronous Many Task Programming Model**. Keita Teranishi, Hemanth Kolla, Nicole Lemaster Slattengren, Matthew Whitlock, Jackson Mayo, Robert L. Clay, Sri Raj Paul, Akihiro Hayashi, Vivek Sarkar, August, 2018. [DOI](https://doi.org/10.2172/1469062)
 
-1. **Performance Evaluation of Hierarchical Barrier Hardware with OSCAR API Analyzer**. Akihiro Kawashima, Yohei Kanehagi, Akihiro Hayashi, Keiji Kimura, Hironori Kasahara. Technical Report of IPSJ. V0l.2013-ARC-206-16 (SWoPP2013), July 2013. (in Japanese)
+1. **Performance Evaluation of Hierarchical Barrier Hardware with OSCAR API Analyzer**. Akihiro Kawashima, Yohei Kanehagi, Akihiro Hayashi, Keiji Kimura, Hironori Kasahara. Technical Report of IPSJ. Vol. 2013-ARC-206-16 (SWoPP2013), July 2013. (in Japanese)
 
 1. **An Investigation of Parallelization and Evaluation on Commercial Multi-core Smart Device**. Hideo Yamamoto, Takashi Goto, Tomohiro Hirano, Kouhei Muto, Hiroki Mikami, Dominic Hillenbrand, Akihiro Hayashi, Keiji Kimura, Hironori Kasahara. Technical Report of IPSJ, Vol. 2013-OS-124, February 2013. (in Japanese)
 
@@ -215,7 +215,7 @@ Publications
 
 1. **Realization of 1 Watt Web Service with RP-X Low-power Multicore Processor**. Yuuki Furuyama, Mamoru Shimaoka, Hiroki Mikami, Akihiro Hayashi, Keiji Kimura, Hironori Kasahara. Technical Report of IPSJ, Vol.2012-ARC-201-24 (SWoPP2012), August 2012. (in Japanese)
 
-1. **Parallelization of Basic Engine Control Software Model on Multicore Processor**. Dan Umeda, Yohei Kanehagi, Hiroki Mikami, Akihiro Hayashi, Mituhiro Tani, Yuji Mori, Keiji Kimura, Hironori Kasahara. Technical Report of IPSJ, Vol.2012-ARC-201-22 (SWoPP2012), August 2012. (in Japanese)
+1. **Parallelization of Basic Engine Control Software Model on Multicore Processor**. Dan Umeda, Yohei Kanehagi, Hiroki Mikami, Akihiro Hayashi, Mitsuhiro Tani, Yuji Mori, Keiji Kimura, Hironori Kasahara. Technical Report of IPSJ, Vol.2012-ARC-201-22 (SWoPP2012), August 2012. (in Japanese)
 
 1. **Automatic Parallelization of Dose Calculation Engine for A Particle Therapy on SMP Servers**. Akihiro Hayashi, Takuji Matsumoto, Hiroki Mikami, Keiji Kimura, Keiji Ya- mamoto, Hironori Saki, Yasuyuki Takatani, Hironori Kasahara. Technical Report of IPSJ, Vol.2011-ARC189HPC132-2 (HOKKE2011), November 2011. (in Japanese)
 

@@ -95,7 +95,7 @@ The following are selected examples of Dr. Hayashi's doctoral and postdoctoral r
 ## Awards
 
 ### Individual Honors and Recognition
-- Outstanding Research Scientist Award, College of Computing, Georgia Institute of Technology, 2024 [LINK](https://www.cc.gatech.edu/annual-awards-and-honors-past-recipients)
+- Outstanding Research Scientist Award, College of Computing, Georgia Institute of Technology, 2024 [LINK](https://www.cc.gatech.edu/gt-computing-annual-awards-and-honors-past-recipients)
 - IEEE Senior Member, 2021.
 - SIG-Recommended Ph.D. Dissertation, Information Processing Society of Japan (IPSJ), 2012.
 - Best presentation award, 5th GCOE Symposium, September 2009.

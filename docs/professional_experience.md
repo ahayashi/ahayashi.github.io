@@ -89,7 +89,7 @@ Dr. Hayashi has supervised and mentored over 30 researchers and students, includ
 The following are selected examples of Dr. Hayashi's doctoral and postdoctoral research supervision within the Habanero group, illustrating contributions to the development of FA-BSP, HClib-Actor, and their applications:
 
 - Sri Raj Paul (Ph.D., 2016–2018, Postdoctoral Fellow, 2019–2022): Co-supervised his doctoral and postdoctoral research, including the joint development of HClib-Actor, establishing the foundation for subsequent FA-BSP research.
-- Youssef Elmougy (Ph.D., 2022-2025, graduated): Closely co-supervised research on scalable asynchronous actor-based distributed applications, contributing to an ISC 2024 publication. His research also received the NERSC Early Career HPC Achievement Award (2023) and contributed to two Best SCALE Challenge Awards at CCGrid (2023 and 2024).
+- Youssef Elmougy (Ph.D., 2022-2025, graduated): Closely co-supervised research on scalable asynchronous actor-based distributed applications, contributing to an ISC 2024 publication. His research also received [the NERSC Early Career HPC Achievement Award](https://www.nersc.gov/news-and-events/news/five-early-career-researchers-honored-with-nersc-achievement-awards) (2023) and contributed to two Best SCALE Challenge Awards at CCGrid (2023 and 2024).
 - Shubhendra Pal Singhal (Ph.D., 2023-2026, dissertation defended): Closely co-supervised research on scalable distributed algorithms and FA-BSP applications, contributing to an SC 2024 publication and the selection of the team's work for the SC25 Student Cluster Competition Reproducibility Challenge.
  
 ## Awards

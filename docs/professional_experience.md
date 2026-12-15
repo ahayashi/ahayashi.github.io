@@ -95,18 +95,18 @@ The following are selected examples of Dr. Hayashi's doctoral and postdoctoral r
 ## Awards
 
 ### Individual Honors and Recognition
-- Outstanding Research Scientist Award, College of Computing, Georgia Institute of Technology, 2024 [LINK](https://www.cc.gatech.edu/annual-
+- Outstanding Research Scientist Award, College of Computing, Georgia Institute of Technology, 2024 [LINK](https://www.cc.gatech.edu/annual-awards-and-honors-past-recipients)
 - IEEE Senior Member, 2021.
 - SIG-Recommended Ph.D. Dissertation, Information Processing Society of Japan (IPSJ), 2012.
 - Best presentation award, 5th GCOE Symposium, September 2009.
 
-### Team and Colaborative Awards
+### Team and Collaborative Awards
 
 - Reproducibility Challenge Selection (SC25 Student Cluster Competition) at the International Conference for High Performance Computing, Networking, Storage, and Analysis  (SC25), November, 2025. (Shubhendra Pal Singhal, Souvadra Hati, Jeffrey Young, Vivek Sarkar, Akihiro Hayashi, Richard Vuduc) [LINK](https://sc25.supercomputing.org/2025/09/social-media-graphs-power-sc25-reproducibility-challenge/)
 - Best SCALE Challenge Award, IEEE TCSC International Scalable Computing Challenge at the 24th IEEE/ACM International Symposium on Cluster, Cloud and Internet Computing (CCGRID2024), May, 2024. (Youssef Elmougy, Akihiro Hayashi, Vivek Sarkar) [LINK](https://2024.ccgrid-conference.org/awards/)
 awards-and-honors-past-recipients)
 - Best SCALE Challenge Award, IEEE TCSC International Scalable Computing Challenge at the 23rd IEEE/ACM International Symposium on Cluster, Cloud and Internet Computing (CCGRID2023), May, 2023. (Youssef Elmougy, Akihiro Hayashi, Vivek Sarkar) [LINK](https://ccgrid2023.iisc.ac.in/awards/)
-- Outstanding Paper award, The 2020 International Conference on High Performance Computing & Simulation (HPCS2020), Mar 2021.
+- Outstanding Paper Award, The 2020 International Conference on High Performance Computing & Simulation (HPCS2020), Mar 2021.
 (Tiago Carneiro, Nouredine Melab, Akihiro Hayashi, Vivek Sarkar) [LINK](https://chapel-lang.org/papers.html)
 - Best Expo Exhibit, 28th Annual International Conference on Computer Science and Software Engineering (CASCON2018), November 2018 (1 best exhibit out of 72 exhibits).
 (Akihiro Hayashi, Gita Koblents, Max Grossman, Kazuaki Ishizaki, Alon Shalev Housfater, Jimmy Kwa, Vivek Sarkar) [LINK (A PDF File will open)](https://ibm.ent.box.com/s/pc7636kqw8jhxd45r1yhtgno2osirpto)
